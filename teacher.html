@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      پروفایل مدرس | خنجر – آموزشگاه نورون
+    </title>
+    <meta name="description" content="پروفایل مدرس آموزشگاه خنجر">
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+    <!--
+      فونت: Lalezar برای تیترهای فانتزی، Vazirmatn برای متن (display=swap یعنی صفحه
+      منتظر فونت نمی‌ماند)
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lalezar&amp;family=Vazirmatn:wght@400;700&amp;display=swap"
+    >
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+
+        try {
+          var theme = localStorage.getItem('khanjar-theme');
+          var wantsDark = matchMedia('(prefers-color-scheme: dark)').matches;
+
+          if (!theme && wantsDark) theme = 'dark';
+          if (theme) root.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <!--
+      سربرگ، فوتر، پس‌زمینه متحرک و مودال را main.js می‌سازد (یک‌بار نوشته، در همه
+      صفحات)
+    -->
+    <main id="main">
+      <div id="teacher-root"></div>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/courses.js"></script>
+    <script src="js/detail.js"></script>
+  </body>
+</html>

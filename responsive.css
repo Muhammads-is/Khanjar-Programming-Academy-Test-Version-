@@ -1,0 +1,70 @@
+/* واکنشگرایی: گریدها خودشان با minmax تطبیق می‌یابند (عرض‌های میانی هم درست)؛ اینجا
+   فقط منوی موبایل است. */
+@media (max-width: 860px) {
+  .burger {
+    display: flex;
+  }
+
+  .links {
+    display: none;
+    position: absolute;
+    inset-inline: 0;
+    top: calc(100% + 12px);
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 28px;
+    background: var(--bg);
+    box-shadow: var(--raise);
+  }
+
+  .bar.open .links {
+    display: flex;
+    animation: drop .35s var(--ease);
+  }
+
+  .links a {
+    text-align: center;
+    padding: 10px;
+  }
+
+  .bar {
+    padding: 8px 16px;
+  }
+
+  .pill {
+    display: none;
+  }
+
+  .links a[aria-current=page] {
+    box-shadow: var(--press);
+  }
+}
+
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+
+@media (max-width: 420px) {
+  .row .btn {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .orb {
+    font-size: .8rem;
+  }
+}
+
+@media (min-width: 1400px) {
+  main,
+  .bar {
+    max-width: 1280px;
+  }
+}

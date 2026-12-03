@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      صفحه اصلی | خنجر – آموزشگاه نورون
+    </title>
+    <meta
+      name="description"
+      content="آموزشگاه خنجر: برنامه‌نویسی، هوش مصنوعی و مهارت‌های دیجیتال"
+    >
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+    <!--
+      فونت: Lalezar برای تیترهای فانتزی، Vazirmatn برای متن (display=swap یعنی صفحه
+      منتظر فونت نمی‌ماند)
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lalezar&amp;family=Vazirmatn:wght@400;700&amp;display=swap"
+    >
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+
+        try {
+          var theme = localStorage.getItem('khanjar-theme');
+          var wantsDark = matchMedia('(prefers-color-scheme: dark)').matches;
+
+          if (!theme && wantsDark) theme = 'dark';
+          if (theme) root.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <!--
+      سربرگ، فوتر، پس‌زمینه متحرک و مودال را main.js می‌سازد (یک‌بار نوشته، در همه
+      صفحات)
+    -->
+    <main id="main">
+      <section class="hero" aria-labelledby="h1">
+        <div class="reveal in">
+          <p class="chip">
+            آموزشگاه نورون · آموزش نسل نو
+          </p>
+          <h1 id="h1">
+            خنجر؛
+            <span class="grad">
+              تیزترین مسیر
+            </span>
+            یادگیری کد ✨
+          </h1>
+          <p class="lead">
+            پایتون، طراحی وب، هوش مصنوعی و مهارت‌های دیجیتال را پروژه‌محور یاد بگیر.
+            دوره‌ات را پیدا کن و درخواست مشاوره بده.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="courses.html">
+              مشاهده دوره‌ها
+            </a>
+            <a class="btn" href="contact.html#register">
+              درخواست مشاوره
+            </a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/icons/logo.svg" alt="" width="240" height="240">
+          <span class="orb o1">
+            Python
+          </span>
+          <span class="orb o2">
+            AI
+          </span>
+          <span class="orb o3">
+            &lt;/&gt;
+          </span>
+          <span class="orb o4">
+            JS
+          </span>
+        </div>
+      </section>
+      <section aria-labelledby="ab">
+        <h2 id="ab">
+          چرا خنجر؟
+        </h2>
+        <div class="grid">
+          <article class="card reveal" style="--i:0">
+            <h3>
+              🧩 پروژه‌محور
+            </h3>
+            <p>
+              هر دوره با یک پروژه عملی تمام می‌شود.
+            </p>
+          </article>
+          <article class="card reveal" style="--i:1">
+            <h3>
+              🛠 اصول اول
+            </h3>
+            <p>
+              ابتدا فناوری‌های پایه، بعد ابزارهای پیشرفته.
+            </p>
+          </article>
+          <article class="card reveal" style="--i:2">
+            <h3>
+              🎓 مسیر روشن
+            </h3>
+            <p>
+              پیش‌نیاز و سرفصل هر دوره از قبل شفاف است.
+            </p>
+          </article>
+          <article class="card reveal" style="--i:3">
+            <h3>
+              💬 مشاوره
+            </h3>
+            <p>
+              قبل از ثبت‌نام، دوره مناسب خودت را بپرس.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section aria-labelledby="fc">
+        <h2 id="fc">
+          دوره‌های منتخب
+        </h2>
+        <div id="featured" class="grid"></div>
+        <p class="more">
+          <a class="btn" href="courses.html">
+            همه دوره‌ها ←
+          </a>
+        </p>
+      </section>
+      <section aria-labelledby="fq">
+        <h2 id="fq">
+          پرسش‌های متداول
+        </h2>
+        <div id="faq-list" class="faq"></div>
+      </section>
+      <section class="cta card reveal">
+        <h2>
+          آماده‌ای تیز شوی؟
+        </h2>
+        <p>
+          همین حالا درخواست مشاوره بده.
+        </p>
+        <a class="btn primary" href="contact.html#register">
+          ثبت درخواست
+        </a>
+      </section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/courses.js"></script>
+  </body>
+</html>

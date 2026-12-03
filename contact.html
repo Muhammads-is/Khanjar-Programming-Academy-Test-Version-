@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      ارتباط با ما | خنجر – آموزشگاه نورون
+    </title>
+    <meta name="description" content="تماس با آموزشگاه و ثبت‌نام آزمایشی">
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+    <!--
+      فونت: Lalezar برای تیترهای فانتزی، Vazirmatn برای متن (display=swap یعنی صفحه
+      منتظر فونت نمی‌ماند)
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lalezar&amp;family=Vazirmatn:wght@400;700&amp;display=swap"
+    >
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+
+        try {
+          var theme = localStorage.getItem('khanjar-theme');
+          var wantsDark = matchMedia('(prefers-color-scheme: dark)').matches;
+
+          if (!theme && wantsDark) theme = 'dark';
+          if (theme) root.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <!--
+      سربرگ، فوتر، پس‌زمینه متحرک و مودال را main.js می‌سازد (یک‌بار نوشته، در همه
+      صفحات)
+    -->
+    <main id="main">
+      <!-- ===== فرم ثبت‌نام آزمایشی ===== -->
+      <section id="register" class="reveal" aria-labelledby="reg-title">
+        <h2 id="reg-title">
+          درخواست ثبت‌نام (آزمایشی)
+        </h2>
+        <p class="note">
+          این فرم فقط نمایشی است؛ هیچ اطلاعاتی ارسال یا ذخیره نمی‌شود.
+        </p>
+        <form id="reg-form" class="card form" novalidate>
+          <div class="field">
+            <label for="name">
+              نام و نام خانوادگی *
+            </label>
+            <input
+              id="name"
+              name="name"
+              autocomplete="name"
+              aria-describedby="name-err"
+              required
+            >
+            <p class="err" id="name-err"></p>
+          </div>
+          <div class="field">
+            <label for="phone">
+              شماره موبایل *
+            </label>
+            <input
+              id="phone"
+              name="phone"
+              inputmode="tel"
+              dir="ltr"
+              placeholder="09123456789"
+              aria-describedby="phone-err"
+              required
+            >
+            <p class="err" id="phone-err"></p>
+          </div>
+          <div class="field">
+            <label for="course">
+              دوره مورد علاقه *
+            </label>
+            <select id="course" name="course" aria-describedby="course-err" required></select>
+            <p class="err" id="course-err"></p>
+          </div>
+          <fieldset class="field">
+            <legend>
+              سطح آشنایی
+            </legend>
+            <label class="radio">
+              <input type="radio" name="level" value="مبتدی" checked>
+              مبتدی
+            </label>
+            <label class="radio">
+              <input type="radio" name="level" value="متوسط">
+              متوسط
+            </label>
+            <label class="radio">
+              <input type="radio" name="level" value="پیشرفته">
+              پیشرفته
+            </label>
+          </fieldset>
+          <div class="field wide">
+            <label for="message">
+              توضیح یا پرسش (اختیاری)
+            </label>
+            <textarea id="message" name="message" rows="3" maxlength="300"></textarea>
+          </div>
+          <div class="field wide">
+            <label class="radio">
+              <input
+                type="checkbox"
+                id="privacy"
+                name="privacy"
+                aria-describedby="privacy-err"
+                required
+              >
+              اطلاعیه حریم خصوصی را خوانده‌ام *
+            </label>
+            <p class="err" id="privacy-err"></p>
+          </div>
+          <button class="btn primary" type="submit">
+            بررسی و ادامه
+          </button>
+        </form>
+        <!-- خلاصه درخواست و تأیید نهایی -->
+        <div id="summary" class="card" hidden aria-live="polite"></div>
+        <p id="reg-status" class="status" role="status" aria-live="polite"></p>
+      </section>
+      <!-- ===== تماس با ما ===== -->
+      <section id="contact" class="reveal" aria-labelledby="contact-title">
+        <h2 id="contact-title">
+          تماس با ما
+        </h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>
+              راه‌های ارتباطی
+            </h3>
+            <p>
+              <a href="tel:09149705262" dir="ltr">
+                09149705262
+              </a>
+            </p>
+            <p>
+              شناسه رسمی:
+              <span dir="ltr">
+                @neuron_core
+              </span>
+            </p>
+            <p class="note">
+              پیرانشهر-بلوار شهید بهشتی-رو به روی هلال احمر-خنجر آکادمی
+            </p>
+          </div>
+          <form id="contact-form" class="card form" novalidate>
+            <div class="field">
+              <label for="c-name">
+                نام *
+              </label>
+              <input id="c-name" aria-describedby="c-name-err">
+              <p class="err" id="c-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="c-phone">
+                شماره تماس *
+              </label>
+              <input
+                id="c-phone"
+                dir="ltr"
+                inputmode="tel"
+                aria-describedby="c-phone-err"
+              >
+              <p class="err" id="c-phone-err"></p>
+            </div>
+            <div class="field wide">
+              <label for="c-msg">
+                پیام *
+              </label>
+              <textarea id="c-msg" rows="3" aria-describedby="c-msg-err"></textarea>
+              <p class="err" id="c-msg-err"></p>
+            </div>
+            <button class="btn primary" type="submit">
+              ارسال آزمایشی
+            </button>
+            <p id="c-status" class="status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>
